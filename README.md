@@ -1,3 +1,5 @@
+
+
 # 股票游乐场
 一步一步完善的自己交易系统搭建的代码片段仓库, **当前代码结构比较混乱**
 
@@ -24,7 +26,7 @@ docker run -p 5601:5601 -p 9200:9200 -p 5044:5044 -v /home/elasticsearch/:/var/l
 
 ```
 {
-    "token": "<your_token>"
+    "TS_TOKEN": "<your_token>"
 }
 ```
 
